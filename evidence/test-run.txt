@@ -1,0 +1,15 @@
+test_a01_owner_authorization (test_controls.OwaspControlTests) ... ok
+test_a02_browser_baseline (test_controls.OwaspControlTests) ... ok
+test_a03_supply_chain_pin (test_controls.OwaspControlTests) ... ok
+test_a04_private_response_requires_secure_transport (test_controls.OwaspControlTests) ... ok
+test_a05_sqlite_parameter_binding_keeps_literals (test_controls.OwaspControlTests) ... ok
+test_a06_booking_design_enforces_caps (test_controls.OwaspControlTests) ... ok
+test_a07_sessions_fail_closed_at_expiry_and_revocation (test_controls.OwaspControlTests) ... ok
+test_a08_integrity_tag_covers_payload_bytes (test_controls.OwaspControlTests) ... ok
+test_a09_audit_and_alert_sinks_receive_minimal_fields (test_controls.OwaspControlTests) ... ok
+test_a10_exception_maps_to_generic_error (test_controls.OwaspControlTests) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.002s
+
+OK
