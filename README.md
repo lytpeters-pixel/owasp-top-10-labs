@@ -11,7 +11,7 @@ python3 -m unittest discover -s tests -v
 python3 -m unittest discover -s tests -v -k a05
 ```
 
-`owasp_lab/controls.py` implements the controls. `tests/test_controls.py` describes the fixture behavior and assertions. The [verification transcript](evidence/test-run.txt) records all ten tests passing.
+`owasp_lab/controls.py` implements the controls. `tests/test_controls.py` describes the fixture behavior and assertions. The [verification transcript](evidence/test-run.txt) records the ten controls and their documentation traceability check.
 
 ## Assessment matrix
 
@@ -35,3 +35,18 @@ Choose one row and explain the boundary, the expected behavior, the negative cas
 ## Local verification and provenance
 
 AI-assisted implementation, documentation and execution on macOS with Python 3.9.6 on December 9, 2026. All ten local controls passed their fixture assertions. The matrix demonstrates selected controls within each category. Peter Olaitan's independent reproduction and review are pending.
+
+## Upgrade verification
+
+The [assessment records](assessments/control-review.md) map each case to a root cause, potential business impact, an observed fixture behavior and mitigation. Every record names a matching executable regression. The impact scenarios remain hypothetical.
+
+```sh
+python3 -m unittest discover -s tests -v
+```
+
+```mermaid
+flowchart LR
+    A[Synthetic records and local resources] --> B[Ten targeted controls] --> C[Positive and negative assertions] --> D[Assessment records and transcript]
+```
+
+[Current test transcript](evidence/test-run.txt)
