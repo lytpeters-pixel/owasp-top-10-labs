@@ -1,3 +1,5 @@
+Python 3.9.6
+test_each_category_maps_to_one_real_regression (test_assessment_records.RecordTests) ... ok
 test_a01_owner_authorization (test_controls.OwaspControlTests) ... ok
 test_a02_browser_baseline (test_controls.OwaspControlTests) ... ok
 test_a03_supply_chain_pin (test_controls.OwaspControlTests) ... ok
@@ -10,6 +12,24 @@ test_a09_audit_and_alert_sinks_receive_minimal_fields (test_controls.OwaspContro
 test_a10_exception_maps_to_generic_error (test_controls.OwaspControlTests) ... ok
 
 ----------------------------------------------------------------------
-Ran 10 tests in 0.002s
+Ran 11 tests in 0.002s
+
+OK
+
+Python 3.12.16
+test_each_category_maps_to_one_real_regression (test_assessment_records.RecordTests.test_each_category_maps_to_one_real_regression) ... ok
+test_a01_owner_authorization (test_controls.OwaspControlTests.test_a01_owner_authorization) ... ok
+test_a02_browser_baseline (test_controls.OwaspControlTests.test_a02_browser_baseline) ... ok
+test_a03_supply_chain_pin (test_controls.OwaspControlTests.test_a03_supply_chain_pin) ... ok
+test_a04_private_response_requires_secure_transport (test_controls.OwaspControlTests.test_a04_private_response_requires_secure_transport) ... ok
+test_a05_sqlite_parameter_binding_keeps_literals (test_controls.OwaspControlTests.test_a05_sqlite_parameter_binding_keeps_literals) ... ok
+test_a06_booking_design_enforces_caps (test_controls.OwaspControlTests.test_a06_booking_design_enforces_caps) ... ok
+test_a07_sessions_fail_closed_at_expiry_and_revocation (test_controls.OwaspControlTests.test_a07_sessions_fail_closed_at_expiry_and_revocation) ... ok
+test_a08_integrity_tag_covers_payload_bytes (test_controls.OwaspControlTests.test_a08_integrity_tag_covers_payload_bytes) ... ok
+test_a09_audit_and_alert_sinks_receive_minimal_fields (test_controls.OwaspControlTests.test_a09_audit_and_alert_sinks_receive_minimal_fields) ... ok
+test_a10_exception_maps_to_generic_error (test_controls.OwaspControlTests.test_a10_exception_maps_to_generic_error) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.003s
 
 OK
